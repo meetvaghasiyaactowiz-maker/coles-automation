@@ -1,0 +1,69 @@
+{
+    "productId": 9263428,
+    "brandId": 1706650274,
+    "brandName": "Huggies",
+    "category": "Nappies & Nappy Pants",
+    "subCategory": "Baby",
+    "productName": "Pure And Sensitive Nappies Size 3",
+    "productDescription": "HUGGIES PURE & SENSITIVE NAPPIES SIZE 3: 68 PACK",
+    "size": "68 Pack",
+    "productLongDescription": "Experience gentle protection with every change with Huggies Pure and Sensitive premium nappies. <br /><br />Our most gentle care, designed for sensitive skin. With simplified ingredients, consciously crafted with no lotions, no added fragrance, less additives and inks, and dermatologically tested. <br /><br />Featuring Airsoft(R) Technology for ultimate softness and comfort for delicate skin and up to 12 hours protection for overnight leaks. <br /><br />Plus, handy features for parents too - like a wetness indicator that changes colour when it's time for a change and our Size Up indicator to show when it's time to move up to the next size. <br /><br />A soft hug, wrapped in modern Disney designs - Huggies Pure and Sensitive Nappies - it's like skincare for the other cheeks, baby.<br /><br />* No added formaldehyde, elemental chlorine, natural rubber latex or other chemicals restricted by Kimberly-Clark<li>Huggies most gentle protection, designed for sensitive skin.</li><br><li>Simplified Ingredients with no lotions, no added fragrance, less additives, and less inks.</li><br><li>Dermatologically tested.</li><br><li>Airsoft(R) Technology for ultimate softness and comfort.</li><br><li>Up to 12 hours protection for overnight leaks.</li><br><li>Handy 'Wetness' and 'Size Up' indictors to help parents navigate change time..</li><br><li>Modern Disney Designs..</li><br><li>Available in unisex Nappies Sizes 1-3..</li><br>",
+    "productVariations": {
+        "totalVariation": 5,
+        "productVariantDetails": [
+            {
+                "productId": 9263348,
+                "productName": "Pure & Sensitive Newborn Nappies Size 1",
+                "brand": "Huggies",
+                "productDescription": "HUGGIES PURE & SENSITIVE NEWBORN NAPPIES SIZE 1: 86 PACK",
+                "size": "86 Pack",
+                "availability": true,
+                "finalPrice": 35,
+                "comparablePrice": "$0.41/ 1ea"
+            },
+            {
+                "productId": 9263392,
+                "productName": "Pure And Sensitive Nappies Size 2",
+                "brand": "Huggies",
+                "productDescription": "HUGGIES PURE & SENSITIVE NAPPIES SIZE 2: 74 PACK",
+                "size": "74 Pack",
+                "availability": true,
+                "finalPrice": 35,
+                "comparablePrice": "$0.47/ 1ea"
+            },
+            {
+                "productId": 9263440,
+                "productName": "Pure & Sensitive Nappy Pants Size 4",
+                "brand": "Huggies",
+                "productDescription": "HUGGIES PURE & SENSITIVE NAPPY PANTS SIZE 4: 54 PACK",
+                "size": "54 Pack",
+                "availability": true,
+                "finalPrice": 35,
+                "comparablePrice": "$0.65/ 1ea"
+            },
+            {
+                "productId": 9263461,
+                "productName": "Pure And Sensitive Nappy Pants Size 5",
+                "brand": "Huggies",
+                "productDescription": "HUGGIES PURE & SENSITIVE NAPPY PANTS SIZE 5: 46 PACK",
+                "size": "46 Pack",
+                "availability": true,
+                "finalPrice": 35,
+                "comparablePrice": "$0.76/ 1ea"
+            },
+            {
+                "productId": 9263472,
+                "productName": "Pure And Sensitive Nappy Pants Size 6: 40 Pack",
+                "brand": "Huggies",
+                "productDescription": "HUGGIES PURE & SENSITIVE NAPPY PANTS SIZE 6: 40 PACK",
+                "size": "40 Pack",
+                "availability": true,
+                "finalPrice": 35,
+                "comparablePrice": "$0.88/ 1ea"
+            }
+        ]
+    },
+    "availability": false,
+    "finalPrice": 35,
+    "comparablePrice": "$0.88/ 1ea"
+}
